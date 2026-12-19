@@ -1,0 +1,1 @@
+Pon tus canciones en esta carpeta y anótalas en playlist.js. También puedes cargarlas desde el menú del juego (botón 'Cargar mi música').
