@@ -1,0 +1,3 @@
+CARPETA sfx
+Pon aqui los efectos y la voz de Lilnaay (mp3/ogg/wav) y escribe sus nombres en config.js.
+Eventos: inicio, salto, agacharse, moneda, golpe, game_over, escudo, record, click, arcoiris, habilidad, disparo, explosion, iman, escudo_on, bandimax, evento, mision.
